@@ -1,0 +1,94 @@
+# Hardware info configure for Shadow HwInfoMtkSM683
+
+## Rules Description:
+## '*' is the separator between key and value(s).
+## '|' is the separator between multiple values.
+### Format for a single value : key* value
+### Format for multiple values: key* value1 | value2 | ...
+### NOTE:
+### 1. EMPTY or NULL value is all right;
+### 2. a space is suggested before and after the separator '|'.
+
+
+###############################################################################################################################
+
+###Before pushing the file, please change the file name to fachwinfocfg，then push file to /vendor/etc.
+
+###############################################################################################################################
+The suffix with values indicates that the corresponding node value should be filled in for the node
+
+cam_front_lens_mfr*/sys/ontim_bootinfo/cam_front_lens_mfr
+cam_front_lens_mfr_values*gc16b3c2_mipi_raw,gc16b3ctxd2_mipi_raw,gc16b3cofilm_mipi_raw,gc16b3cxl_mipi_raw
+front_camera_msn*/sys/ontim_bootinfo/front_camera_msn
+
+cam_back_lens_mfr*/sys/ontim_bootinfo/cam_back_lens_mfr
+cam_back_lens_mfr_values*s5kgn9sp_mipi_raw,s5kgn9spofxian_mipi_raw
+main_camera_msn*/sys/ontim_bootinfo/main_camera_msn
+
+cam_uw_lens_mfr*/sys/ontim_bootinfo/cam_uw_lens_mfr
+cam_uw_lens_mfr_values*gc08a8_mipi_raw,gc08a8txd_mipi_raw,gc08a8xl_mipi_raw,gc08a8syx_mipi_raw
+uw_camera_msn*/sys/ontim_bootinfo/uw_camera_msn
+
+cam_tele_lens_mfr*/sys/ontim_bootinfo/cam_tele_lens_mfr
+cam_tele_lens_mfr_values*ov50d40txd_mipi_raw,ov50d40_mipi_raw,ov50d40ofilm_mipi_raw
+tele_camera_msn*/sys/ontim_bootinfo/tele_camera_msn
+
+cam_micro_mfr*/sys/ontim_bootinfo/cam_micro_lens_mfr
+cam_micro_mfr_values*gc02m1_mipi_raw
+micro_camera_msn*/sys/ontim_bootinfo/micro_camera_msn
+
+###camera factory
+cam_vendor_info_list*/sys/ontim_bootinfo/cam_vendor_info_list
+
+lcd_mfr*/sys/ontim_bootinfo/lcd_info
+tp_capacity*/proc/touchscreen/fts_test
+speaker_mfr*/sys/bus/i2c/drivers/tfa98xx/6-0034/name
+battery_capacity*/sys/class/power_supply/battery/capacity
+battery_energy*/sys/class/power_supply/mtk-gauge/energy_now
+battery_mfr*/sys/ontim_bootinfo/bat_info
+battery_control_node*/proc/mtk_battery_cmd/current_cmd
+charger_ic_mfr*/sys/ontim_bootinfo/main_charger_info
+charger2_ic_mfr*/sys/ontim_bootinfo/slave_charger_info
+power_usb_type*/proc/charger/usb_real_type
+quick_charge_type*/proc/charger/usb_real_type
+storage_mfr*/sys/devices/platform/soc/112b0000.ufshci/string_descriptors/manufacturer_name
+tp_mfr*/sys/ontim_bootinfo/tp_info
+type_cc_status*/proc/charger/typec_cc_orientation
+nfc_mfr*/sys/ontim_bootinfo/nfc_mfr
+factory_partition*/dev/block/by-name/factory
+proinfo_partition*/dev/block/by-name/proinfo
+brightness_mfr*/sys/devices/platform/display_id/brightnessid
+charge_current*/sys/class/power_supply/battery/current_now
+charge_voltage*/sys/class/power_supply/usb/voltage_now
+usb_real_type*/proc/charger/usb_real_type
+charge_chip*/sys/ontim_bootinfo/slave_charger_info
+battery_quse*/proc/charger/nt_quse
+headsetStatePath*/sys/bus/platform/drivers/pmic-codec-accdet/state
+typec_mfr*/sys/ontim_bootinfo/typec_info
+vibrator_mfr*/sys/ontim_bootinfo/vibrator_info
+cam_16_5_path*mnt/vendor/persist/camera/dualcam_cali.bin
+cam_16_8_path*mnt/vendor/persist/camera/dualcam_cali_16_8.bin
+fp_panel_status*/sys/panel_feature/fp_status
+breathing_light*/sys/class/leds/noth_leds/state
+###############################################################################################################################
+
+###############################################################################################################################
+#runin error code
+lcd_code*/sys/ontim_errcode/errcode_lcd
+tp_code*/sys/ontim_errcode/errcode_tp
+memory_code*/sys/ontim_errcode/errcode_memory
+vibrator_code*/sys/ontim_errcode/errcode_vib
+audio_code*/sys/ontim_errcode/errcode_audio
+usb_code*/sys/ontim_errcode/errcode_usb
+fp_code*/sys/ontim_errcode/errcode_fp
+charge_code*/sys/ontim_errcode/errcode_charger
+wifi_code*/sys/ontim_errcode/errcode_wifi
+bt_code*/sys/ontim_errcode/errcode_bt
+gps_code*/sys/ontim_errcode/errcode_gps
+nfc_code*/sys/ontim_errcode/errcode_nfc
+cam_back_code*/sys/ontim_errcode/errcode_cam_back
+cam_front_code*/sys/ontim_errcode/errcode_cam_front
+cam_uw_code*/sys/ontim_errcode/errcode_cam_uw
+cam_tele_code*/sys/ontim_errcode/errcode_cam_tele
+
+###############################################################################################################################

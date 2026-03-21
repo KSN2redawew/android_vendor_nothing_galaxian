@@ -1,0 +1,5 @@
+<!--
+    Input:
+        vendor/noth/configs/odm/etc/vintf/Galaga/manifest_IND.xml
+-->
+<manifest version="7.0" type="device"/>

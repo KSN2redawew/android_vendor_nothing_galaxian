@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+    <category name="assistmmi">
+        isDisplayAssist:false;
+    </category>
+    <category name="dc">
+        battery_capacity:cat /sys/class/power_supply/battery/capacity;
+        cpu_node:cat /proc/device-tree/model;
+        simcard_node:cat /sys/ontim_bootinfo/hw_sd_tray;
+        shipmode_node:/proc/charger/ship_mode;
+        match_color:cat /mnt/vendor/persist/color;
+        battery_health:cat /proc/charger/battery_health;
+        mac_address_filename:mnt/vendor/nvdata/APCFG/APRDEB/WIFI;
+    </category>
+    <category name="deviceinfo">
+        <!--invisible : no need informations-->
+        invisible:No;
+    </category>
+    <category name="sarsensor">
+        sarsensor_id:65546;
+        channelID:0;
+        top_bottom_test:true;
+        needCalibration:true;
+    </category>
+    <category name="key">
+    <!--The format is name: value pms_shield_power, which indicates whether PhoneWindowManager is displaying the Power button function. 1-Blocked, 0-Not Blocked-->
+        pms_shield_power:1;
+    </category>
+    <category name="psensorcali">
+        psensorcali_path:/mnt/vendor/nvcfg/sensor/ps_cali.json;
+        calibrated_manner:3;
+    </category>
+    <category name="tptest">
+        raw_data_path:/sdcard/testdata.csv;
+        raw_data_cmd:proc/touchscreen/fts_test_csv;
+    </category>
+    <category name="psensor">
+        <!--check_cali_state:true;Check the calibration file during psensor testing-->
+        check_cali_state:true;
+    </category>
+    <category name="bluetooth">
+        action_1:android.bluetooth.device.action.FOUND;
+        action_2:android.bluetooth.device.action.NAME_CHANGED;
+        action_start_change:android.bluetooth.adapter.action.STATE_CHANGED;
+    </category>
+    <category name="lsensorcali">
+        lsensorcali_path:/mnt/vendor/nvcfg/sensor/als_cali.json;
+    </category>
+    <category name="accelsensor">
+        X_MIN_VALUE:-5.88;
+        X_MAX_VALUE:-3.92;
+        Y_MIN_VALUE:3.92;
+        Y_MAX_VALUE:5.88;
+        Z_MIN_VALUE:5.201;
+        Z_MAX_VALUE:8.667;
+    </category>
+    <category name="Haccelsensor">
+        xy_min:-0.3;
+        xy_max:0.3;
+    </category>
+    <category name="camera">
+        <!--This string define camera test. The format is XXXX:YYYY,ZZZZ;
+             cam_back_main: indicate the number of cameras.  0:camera id is 0, 0_jd_hi1336_union: camera hwinfo.-->
+        cam_back_main:0;
+        cam_front_main:1;
+        cam_uw_main:2;
+        cam_tele_main:3;
+        cam_micro_main:3;
+    </category>
+    <category name="mic">
+        <!--preMicParams:main mic. postMicParams:fu mic-->
+        preMicParams:SET_MIC_CHOOSE=1,SET_MIC_CHOOSE=0;
+        postMicParams:SET_MIC_CHOOSE=2,SET_MIC_CHOOSE=0;
+    </category>
+    <category name="batteryCharge">
+        <!--config for battery.-->
+        quick_charge:true;
+    </category>
+    <category name="gsensor">
+        <!--config for gyrosensor.-->
+        min_value:-0.1;
+        max_value:0.1;
+    </category>
+    <category name="AudioTest">
+        <!-- parameters setted to audio system when test speaker and receiver-->
+        Audio_Channel_Type:bypass_speaker=true,bypass_speaker=false;
+        Main_Mic_Record:SET_MIC_CHOOSE=1,SET_MIC_CHOOSE=0;
+        Aux_Mic_Record:SET_MIC_CHOOSE=2,SET_MIC_CHOOSE=0;
+        Receiver_Channel_Type:bypass_receiver=true,bypass_receiver=false;
+    </category>
+</configuration>

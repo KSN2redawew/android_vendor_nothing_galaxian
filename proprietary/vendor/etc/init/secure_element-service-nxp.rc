@@ -1,0 +1,10 @@
+#BULB-6626,zhanghao,20250507,NFC,begin
+on property:ro.boot.hardware.sku=JPN
+    start  vendor.secure_element_hal_service
+	
+service vendor.secure_element_hal_service /vendor/bin/hw/android.hardware.secure_element-service.nxp
+    class early_hal
+    user secure_element
+    group secure_element
+    disabled
+#BULB-6626,zhanghao,20250507,NFC,end

@@ -1,0 +1,5 @@
+on post-fs-data
+    mkdir /data/nt_performance 0770 root system encryption=None
+    copy /vendor/etc/nt_performance/nt_perf_enhancer.cfg /data/nt_performance/nt_perf_enhancer.cfg
+    chown system system /data/nt_performance/nt_perf_enhancer.cfg
+    chmod 0660 /data/nt_performance/nt_perf_enhancer.cfg
